@@ -10,9 +10,9 @@ public:
         long long l = 0, r = 2'000'000'000;
 
         while(l < r){
-            long long m = (l + r) / 2;
+            int m = (l + r) / 2;
 
-            long long v = m / a + m / b + m / c - m / ab - m / bc - m / ca + m / abc;
+            int v = m / a + m / b + m / c - m / ab - m / bc - m / ca + m / abc;
 
             if(v >= n) r = m;
             else l = m + 1;
